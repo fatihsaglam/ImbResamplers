@@ -1,0 +1,32 @@
+Package: ImbResamplers
+Type: Package
+Title: A Collection of SMOTE-Based and Hybrid Resampling Methods for Imbalanced Learning
+Version: 1.0.0
+Authors@R:
+    c(
+        person("Fatih", "Saglam", email = "saglamf89@gmail.com",
+               role = c("aut", "cre"),
+               comment = c(ORCID = "0000-0002-2084-2008"))
+    )
+Description: Provides a unified framework for SMOTE-based and hybrid resampling
+    algorithms designed to address class imbalance in classification and regression
+    problems. Implemented methods include SMOTE with Boosting (SMOTEWB),
+    Monte Carlo SMOTE (MCSMOTE), and other adaptive and noise-robust techniques.
+    Each method can be accessed through a consistent interface returning
+    resampled datasets. Additional resampling methods are planned for future releases.
+Depends:
+    R (>= 4.4)
+Imports:
+    stats,
+    FNN,
+    RANN,
+    Rfast,
+    rpart
+Suggests:
+    testthat,
+    knitr,
+    rmarkdown
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: false
+RoxygenNote: 7.3.2
